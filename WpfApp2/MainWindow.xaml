@@ -1,0 +1,30 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="615">
+    <Grid Margin="68,43,-68,-43">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="8*"/>
+            <ColumnDefinition Width="197*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Навигация -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Background="LightBlue" Margin="-55,-25,81,25" Grid.ColumnSpan="2">
+            <Button Content="Товары" Width="100" Height="30" Margin="5" Click="ShowProducts_Click"/>
+            <Button Content="Корзина" Width="100" Height="30" Margin="5" Click="ShowCart_Click"/>
+            <Button Content="Заказы" Width="100" Height="30" Margin="5" Click="ShowOrders_Click"/>
+        </StackPanel>
+
+        <!-- Контент -->
+        <Frame Grid.Row="1" x:Name="MainFrame" NavigationUIVisibility="Hidden" Grid.ColumnSpan="2"/>
+
+    </Grid>
+</Window>
